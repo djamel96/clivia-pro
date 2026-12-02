@@ -1,0 +1,407 @@
+[
+  {
+    "id": 10001,
+    "name": "Nettoyant",
+    "description": "Laits, lotions et mousses nettoyants pour le visage et le corps"
+  },
+  {
+    "id": 10002,
+    "name": "Eau de toilette",
+    "description": "Parfums en eau de toilette, femme et homme"
+  },
+  {
+    "id": 10003,
+    "name": "Déodorant",
+    "description": "Déodorants et anti-transpirants en spray ou roll-on"
+  },
+  {
+    "id": 10004,
+    "name": "Savon",
+    "description": "Savons solides (pains) pour les mains et le corps"
+  },
+  {
+    "id": 10005,
+    "name": "Déodorant stick",
+    "description": "Déodorants et anti-transpirants en stick"
+  },
+  {
+    "id": 10006,
+    "name": "Gel",
+    "description": "Gels divers (soin, corps, coiffure) non classés ailleurs"
+  },
+  {
+    "id": 10007,
+    "name": "Shampooing",
+    "description": "Shampooings pour tous types de cheveux"
+  },
+  {
+    "id": 10008,
+    "name": "Gel douche",
+    "description": "Gels et crèmes de douche pour le corps"
+  },
+  {
+    "id": 10009,
+    "name": "Gel coiffant",
+    "description": "Gels de coiffage et de fixation pour cheveux"
+  },
+  {
+    "id": 10010,
+    "name": "Crème",
+    "description": "Crèmes de soin pour le visage, le corps et les mains"
+  },
+  {
+    "id": 10011,
+    "name": "Masque",
+    "description": "Masques de soin pour le visage et les cheveux"
+  },
+  {
+    "id": 10012,
+    "name": "Savon liquide",
+    "description": "Savons liquides pour les mains, en flacon ou en recharge"
+  },
+  {
+    "id": 10013,
+    "name": "Sérum",
+    "description": "Sérums de soin pour le visage et les cheveux"
+  },
+  {
+    "id": 10014,
+    "name": "Après-shampooing",
+    "description": "Après-shampooings et démêlants"
+  },
+  {
+    "id": 10015,
+    "name": "Coffret eau de toilette",
+    "description": "Coffrets cadeaux autour d'une eau de toilette"
+  },
+  {
+    "id": 10016,
+    "name": "Protection féminine",
+    "description": "Serviettes hygiéniques, protège-slips et tampons"
+  },
+  {
+    "id": 10017,
+    "name": "Coton",
+    "description": "Cotons démaquillants, coton hydrophile et cotons-tiges"
+  },
+  {
+    "id": 10018,
+    "name": "Gel nettoyant",
+    "description": "Gels nettoyants pour le visage"
+  },
+  {
+    "id": 10019,
+    "name": "Dentifrice",
+    "description": "Dentifrices et pâtes dentaires"
+  },
+  {
+    "id": 10020,
+    "name": "Dépilatoire",
+    "description": "Crèmes et produits dépilatoires"
+  },
+  {
+    "id": 10021,
+    "name": "Coloration",
+    "description": "Colorations et teintures pour cheveux"
+  },
+  {
+    "id": 10022,
+    "name": "Défrisant",
+    "description": "Produits de défrisage et de lissage des cheveux"
+  },
+  {
+    "id": 10023,
+    "name": "Brosse à dents",
+    "description": "Brosses à dents manuelles"
+  },
+  {
+    "id": 10024,
+    "name": "Poudre",
+    "description": "Poudres cosmétiques pour le visage, le corps ou les cheveux"
+  },
+  {
+    "id": 10025,
+    "name": "Rasage",
+    "description": "Rasoirs manuels, lames et accessoires de rasage"
+  },
+  {
+    "id": 10026,
+    "name": "Cire",
+    "description": "Cires dépilatoires (pots, bandes) et cires coiffantes"
+  },
+  {
+    "id": 10027,
+    "name": "Gel à raser",
+    "description": "Gels de rasage"
+  },
+  {
+    "id": 10028,
+    "name": "Mousse à raser",
+    "description": "Mousses de rasage"
+  },
+  {
+    "id": 10029,
+    "name": "Talc",
+    "description": "Talcs pour le corps et pour bébé"
+  },
+  {
+    "id": 10030,
+    "name": "Démaquillant",
+    "description": "Démaquillants pour le visage et les yeux, eaux micellaires"
+  },
+  {
+    "id": 10031,
+    "name": "Bain de bouche",
+    "description": "Bains de bouche et solutions d'hygiène buccale"
+  },
+  {
+    "id": 10032,
+    "name": "Eau de parfum",
+    "description": "Parfums en eau de parfum, plus concentrés que l'eau de toilette"
+  },
+  {
+    "id": 10033,
+    "name": "Eau de Cologne",
+    "description": "Eaux de Cologne, parfums frais et légers"
+  },
+  {
+    "id": 10034,
+    "name": "Brume parfumée",
+    "description": "Brumes et sprays parfumés pour le corps (body mist)"
+  },
+  {
+    "id": 10035,
+    "name": "Lait corporel",
+    "description": "Laits et lotions hydratants pour le corps"
+  },
+  {
+    "id": 10036,
+    "name": "Huile corporelle",
+    "description": "Huiles de soin et de massage pour le corps"
+  },
+  {
+    "id": 10037,
+    "name": "Gommage",
+    "description": "Gommages et exfoliants pour le visage et le corps"
+  },
+  {
+    "id": 10038,
+    "name": "Lotion tonique",
+    "description": "Lotions toniques et eaux florales pour le visage"
+  },
+  {
+    "id": 10039,
+    "name": "Protection solaire",
+    "description": "Crèmes, laits et sprays solaires"
+  },
+  {
+    "id": 10040,
+    "name": "Baume à lèvres",
+    "description": "Baumes et sticks de soin pour les lèvres"
+  },
+  {
+    "id": 10041,
+    "name": "Huile capillaire",
+    "description": "Huiles de soin pour les cheveux"
+  },
+  {
+    "id": 10042,
+    "name": "Laque",
+    "description": "Laques et sprays de fixation pour cheveux"
+  },
+  {
+    "id": 10043,
+    "name": "Henné",
+    "description": "Henné naturel pour les cheveux et le corps"
+  },
+  {
+    "id": 10044,
+    "name": "Fond de teint",
+    "description": "Fonds de teint, BB crèmes et correcteurs"
+  },
+  {
+    "id": 10045,
+    "name": "Rouge à lèvres",
+    "description": "Rouges à lèvres, gloss et crayons à lèvres"
+  },
+  {
+    "id": 10046,
+    "name": "Mascara",
+    "description": "Mascaras pour les cils"
+  },
+  {
+    "id": 10047,
+    "name": "Eye-liner",
+    "description": "Eye-liners et crayons pour les yeux"
+  },
+  {
+    "id": 10048,
+    "name": "Fard à paupières",
+    "description": "Fards et palettes pour les paupières"
+  },
+  {
+    "id": 10049,
+    "name": "Vernis à ongles",
+    "description": "Vernis à ongles et soins des ongles"
+  },
+  {
+    "id": 10050,
+    "name": "Dissolvant",
+    "description": "Dissolvants pour vernis à ongles"
+  },
+  {
+    "id": 10051,
+    "name": "Après-rasage",
+    "description": "Lotions et baumes après-rasage"
+  },
+  {
+    "id": 10052,
+    "name": "Fil dentaire",
+    "description": "Fils dentaires et brossettes interdentaires"
+  },
+  {
+    "id": 10053,
+    "name": "Lingettes",
+    "description": "Lingettes nettoyantes, démaquillantes et pour bébé"
+  },
+  {
+    "id": 10054,
+    "name": "Mouchoirs",
+    "description": "Mouchoirs en papier, en boîte ou en paquet"
+  },
+  {
+    "id": 10055,
+    "name": "Gel hydroalcoolique",
+    "description": "Gels et solutions hydroalcooliques pour les mains"
+  },
+  {
+    "id": 10056,
+    "name": "Bain moussant",
+    "description": "Bains moussants et sels de bain"
+  },
+  {
+    "id": 10057,
+    "name": "Couches bébé",
+    "description": "Couches et culottes pour bébé"
+  },
+  {
+    "id": 10058,
+    "name": "Soin bébé",
+    "description": "Shampooings, crèmes, laits et huiles pour bébé"
+  },
+  {
+    "id": 10059,
+    "name": "Accessoires",
+    "description": "Accessoires de beauté : trousses, pinceaux, limes, pinces à épiler"
+  },
+  {
+    "id": 10060,
+    "name": "Sèche-cheveux",
+    "description": "Sèche-cheveux électriques"
+  },
+  {
+    "id": 10061,
+    "name": "Lisseur",
+    "description": "Fers à lisser les cheveux"
+  },
+  {
+    "id": 10062,
+    "name": "Boucleur",
+    "description": "Fers à boucler et boucleurs automatiques"
+  },
+  {
+    "id": 10063,
+    "name": "Brosse soufflante",
+    "description": "Brosses soufflantes et brosses chauffantes"
+  },
+  {
+    "id": 10064,
+    "name": "Épilateur électrique",
+    "description": "Épilateurs électriques pour le corps et le visage"
+  },
+  {
+    "id": 10065,
+    "name": "Tondeuse",
+    "description": "Tondeuses pour cheveux, barbe et corps"
+  },
+  {
+    "id": 10066,
+    "name": "Rasoir électrique",
+    "description": "Rasoirs électriques pour homme et femme"
+  },
+  {
+    "id": 10067,
+    "name": "Brosse à dents électrique",
+    "description": "Brosses à dents électriques et têtes de rechange"
+  },
+  {
+    "id": 10068,
+    "name": "Sac femme",
+    "description": "Sacs à main, sacs bandoulière et cabas pour femme"
+  },
+  {
+    "id": 10069,
+    "name": "Pochette",
+    "description": "Pochettes et petits sacs de soirée"
+  },
+  {
+    "id": 10070,
+    "name": "Portefeuille",
+    "description": "Portefeuilles et porte-cartes, femme et homme"
+  },
+  {
+    "id": 10071,
+    "name": "Ceinture femme",
+    "description": "Ceintures pour femme"
+  },
+  {
+    "id": 10072,
+    "name": "Ceinture homme",
+    "description": "Ceintures pour homme"
+  },
+  {
+    "id": 10073,
+    "name": "Lunettes de soleil",
+    "description": "Lunettes de soleil, femme et homme"
+  },
+  {
+    "id": 10074,
+    "name": "Bijoux",
+    "description": "Bijoux fantaisie : colliers, bracelets, bagues, boucles d'oreilles"
+  },
+  {
+    "id": 10075,
+    "name": "Montre",
+    "description": "Montres, femme et homme"
+  },
+  {
+    "id": 10076,
+    "name": "Accessoires cheveux",
+    "description": "Peignes, brosses, barrettes, pinces et élastiques pour cheveux"
+  },
+  {
+    "id": 10077,
+    "name": "Lingerie",
+    "description": "Soutiens-gorge, culottes et ensembles de lingerie pour femme"
+  },
+  {
+    "id": 10078,
+    "name": "Sous-vêtements homme",
+    "description": "Caleçons, boxers et maillots de corps pour homme"
+  },
+  {
+    "id": 10079,
+    "name": "Pyjama",
+    "description": "Pyjamas et vêtements de nuit"
+  },
+  {
+    "id": 10080,
+    "name": "Chaussettes",
+    "description": "Chaussettes pour femme, homme et enfant"
+  },
+  {
+    "id": 10081,
+    "name": "Collants",
+    "description": "Collants et bas"
+  }
+]
