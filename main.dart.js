@@ -11427,7 +11427,7 @@ m.a=!1
 p=$.L()
 o=t.z
 s=3
-return A.c(A.bw(p,A.ec("La version "+a+" est disponible (vous avez la 3.4.0).\nRecharger maintenant ? Une saisie non enregistr\xe9e sera perdue.",null,"Plus tard","Recharger",280,new A.bpB(),new A.bpC(m),!0,"Nouvelle version disponible",B.B),!0,o),$async$Yt)
+return A.c(A.bw(p,A.ec("La version "+a+" est disponible (vous avez la 3.5.0).\nRecharger maintenant ? Une saisie non enregistr\xe9e sera perdue.",null,"Plus tard","Recharger",280,new A.bpB(),new A.bpC(m),!0,"Nouvelle version disponible",B.B),!0,o),$async$Yt)
 case 3:if(!m.a){q=!0
 s=1
 break}A.bw(p,B.cR,!1,o)
@@ -66506,7 +66506,7 @@ Dj(a){return this.aJx(a)},
 aJx(a){var s=0,r=A.h(t.H),q=this,p,o
 var $async$Dj=A.i(function(b,c){if(b===1)return A.d(c,r)
 for(;;)switch(s){case 0:o=a.a
-s=A.btq(o,"3.4.0")?2:4
+s=A.btq(o,"3.5.0")?2:4
 break
 case 2:o.toString
 s=5
@@ -66514,7 +66514,7 @@ return A.c(q.JX(o),$async$Dj)
 case 5:s=3
 break
 case 4:p=!1
-if(q.a)if(a.b)if(!q.f)p=A.b_z(o)==null||A.btq("3.4.0",o)
+if(q.a)if(a.b)if(!q.f)p=A.b_z(o)==null||A.btq("3.5.0",o)
 s=p?6:7
 break
 case 6:s=8
@@ -66526,7 +66526,7 @@ var $async$LU=A.i(function(a,b){if(a===1){p.push(b)
 s=q}for(;;)switch(s){case 0:n.f=!0
 q=2
 s=5
-return A.c(n.d.Qf("3.4.0"),$async$LU)
+return A.c(n.d.Qf("3.5.0"),$async$LU)
 case 5:o.push(4)
 s=3
 break
@@ -92300,7 +92300,7 @@ gb4L(){var s,r,q,p,o,n,m=this.a.bA(),l=t.N,k=A.C(l,t.S)
 for(s=this.b,r=new A.eL(s,A.v(s).i("eL<1,2>")).gX(0);r.n();){q=r.d
 k.l(0,q.a,J.b4(q.b))}r=A.a([],t.s)
 for(p=this.c,o=p.length,n=0;n<p.length;p.length===o||(0,A.H)(p),++n)r.push(p[n].a)
-return A.aB(["exportedAt",m,"appVersion","3.4.0","counts",k,"failed",r,"data",s],l,t.z)},
+return A.aB(["exportedAt",m,"appVersion","3.5.0","counts",k,"failed",r,"data",s],l,t.z)},
 gOG(){var s,r,q,p=A.C(t.N,t.J)
 for(s=this.b,s=new A.eL(s,A.v(s).i("eL<1,2>")).gX(0);s.n();){r=s.d
 q=r.b
@@ -172925,7 +172925,7 @@ B.byc=new A.aT("Les produits sont choisis ensuite, sur le r\xe9capitulatif de l'
 B.bye=new A.aT("Ajouter un produit",null,B.d1,null,null,null,null,null,null,null,null)
 B.byg=new A.aT("Fermer",null,null,null,null,null,null,null,null,null,null)
 B.bvz=new A.J(!0,B.cC,null,"Metropolis",null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.bym=new A.aT("Version 3.4.0",null,B.bvz,B.an,null,null,null,null,null,null,null)
+B.bym=new A.aT("Version 3.5.0",null,B.bvz,B.an,null,null,null,null,null,null,null)
 B.byn=new A.aT("Non vendus depuis",null,B.dX,null,null,null,null,null,null,null,null)
 B.byo=new A.aT("Prix Total",null,B.eY,null,null,null,null,null,null,null,null)
 B.byu=new A.aT("1",null,B.kA,null,null,null,null,null,null,null,null)
