@@ -1,0 +1,57 @@
+[
+  {
+    "id": 10082,
+    "name": "Parfum",
+    "description": "Eaux de parfum et parfums, femme et homme, testeurs et coffrets de parfum compris (les extraits ont leur propre catégorie : Extrait)"
+  },
+  {
+    "id": 10092,
+    "name": "Extrait",
+    "description": "Extraits de parfum, plus concentrés et plus tenaces que l'eau de parfum, femme et homme, testeurs et coffrets d'extrait compris"
+  },
+  {
+    "id": 10083,
+    "name": "Eau de toilette",
+    "description": "Eaux de toilette et eaux de Cologne, femme et homme, brumes et sprays parfumés pour le corps (body mist), testeurs et coffrets d'eau de toilette compris"
+  },
+  {
+    "id": 10084,
+    "name": "Shampooing et douche",
+    "description": "Tout ce qui lave les cheveux et le corps : shampooings, après-shampooings et démêlants, gels et crèmes de douche, savons en pain et savons liquides (flacons et recharges), bains moussants et sels de bain"
+  },
+  {
+    "id": 10085,
+    "name": "Soin des cheveux",
+    "description": "Soin, coiffage et coloration : masques, huiles, sérums et soins capillaires (kératine, protéines), gels, cires et crèmes coiffantes, laques et fixateurs, colorations, teintures et henné, défrisants et lissants"
+  },
+  {
+    "id": 10086,
+    "name": "Soin du visage et du corps",
+    "description": "Crèmes visage, corps et mains, sérums, masques visage, nettoyants et gels nettoyants, démaquillants et eaux micellaires, lotions toniques, gommages, laits et huiles corporels, protection solaire, baumes à lèvres, talc"
+  },
+  {
+    "id": 10087,
+    "name": "Maquillage",
+    "description": "Teint (fonds de teint, BB crèmes, correcteurs, poudres, blush), yeux (mascaras, eye-liners, crayons, fards à paupières), lèvres (rouges à lèvres, gloss, crayons), ongles (vernis, dissolvants, faux ongles)"
+  },
+  {
+    "id": 10088,
+    "name": "Hygiène et déodorants",
+    "description": "Déodorants et anti-transpirants (spray, roll-on, stick), dentifrices, brosses à dents manuelles, bains de bouche, fil dentaire, protection féminine, cotons et cotons-tiges, lingettes, mouchoirs, gels hydroalcooliques, couches et soins pour bébé"
+  },
+  {
+    "id": 10089,
+    "name": "Rasage et épilation",
+    "description": "Rasoirs manuels et lames, gels et mousses à raser, après-rasage, crèmes dépilatoires, cires et bandes de cire, papier à épiler"
+  },
+  {
+    "id": 10090,
+    "name": "Appareils électriques",
+    "description": "Appareils de beauté et de soin : sèche-cheveux, lisseurs, boucleurs, brosses soufflantes, épilateurs, tondeuses, rasoirs électriques, brosses à dents électriques et leurs têtes de rechange"
+  },
+  {
+    "id": 10091,
+    "name": "Accessoires",
+    "description": "Bijoux (colliers, bracelets, bagues, boucles d'oreilles), montres, sacs, pochettes, portefeuilles, ceintures, lunettes de soleil, accessoires cheveux (peignes, brosses, barrettes, élastiques), accessoires de beauté (trousses, pinceaux, éponges, limes, pinces à épiler, miroirs), lingerie, pyjamas, chaussettes et collants"
+  }
+]
